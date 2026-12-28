@@ -49,7 +49,7 @@ O projeto foi desenvolvido com as seguintes tecnologias e bibliotecas:
 * **[React.js](https://react.dev/)**: Biblioteca principal para a construção da interface.
 * **[Vite](https://vitejs.dev/)**: Ferramenta de build e servidor de desenvolvimento de alta performance.
 * **JavaScript (ES6+)**
-* **CSS3**: Para estilização, utilizando Flexbox, Grid e Media Queries.
+* **[Tailwind CSS](https://tailwindcss.com/)**: Para a estilização.
 * **[React Icons](https://react-icons.github.io/react-icons/)**: Para a utilização de ícones (Instagram, WhatsApp).
 * **[React Slick](https://react-slick.neostack.com/)**: Para a criação dos carrosséis.
 * **[AOS (Animate On Scroll)](https://michalsnik.github.io/aos/)**: Para as animações de rolagem.
@@ -62,4 +62,24 @@ Para rodar este projeto localmente, siga os passos abaixo:
 
 1. **Clone o repositório**
    ```bash
-   git clone [https://github.com/AlessandroLima25/LANDING-PAGE-MARA.git](https://github.com/AlessandroLima25/LANDING-PAGE-MARA.git)
+   git clone https://github.com/alessandrolsdev/landing-page-mara.git
+   cd landing-page-mara
+   ```
+
+2. **Instale as dependências** (requer Node.js 20.19 ou superior)
+   ```bash
+   npm install
+   ```
+
+3. **Inicie o servidor de desenvolvimento**
+   ```bash
+   npm run dev
+   ```
+
+O site abre em `http://localhost:5173`. Para o build de produção, use `npm run build`; para conferi-lo localmente, `npm run preview`.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE).
